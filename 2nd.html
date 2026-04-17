@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Eldoret | Travel Guide</title>
+    <meta name="description" content="Explore Eldoret, Kenya. Discover attractions, transport options, accommodation, and travel tips.">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f9f4;
+            margin: 0;
+        }
+
+        header {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #3cb371;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: white;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #246b45;
+        }
+
+        #topBtn {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Explore Eldoret with Jess</h1>
+    <p>Your Guide to Traveling Around Eldoret, Kenya</p>
+</header>
+
+<nav>
+    <a href="#attractions">Attractions</a>
+    <a href="#transport">Transport</a>
+    <a href="#accommodation">Stay</a>
+    <a href="#food">Food</a>
+    <a href="#tips">Tips</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="attractions">
+    <h2>Top Attractions</h2>
+
+    <div class="card">
+        <h3>Chepkiit Waterfalls</h3>
+        <p>A beautiful natural waterfall perfect for relaxation and photography.</p>
+    </div>
+
+    <div class="card">
+        <h3>Rupa’s Mall</h3>
+        <p>A modern mall with shopping, dining, and entertainment.</p>
+    </div>
+
+    <div class="card">
+        <h3>Poa Place Gardens</h3>
+        <p>A great place for families with gardens and fun activities.</p>
+    </div>
+</section>
+
+<section id="transport">
+    <h2>Getting Around</h2>
+
+    <div class="card">
+        <p><strong>Matatus:</strong> Cheap and available everywhere.</p>
+        <p><strong>Boda Boda:</strong> Fast but always wear a helmet.</p>
+        <p><strong>Taxis:</strong> Best for comfort and longer distances.</p>
+    </div>
+</section>
+
+<section id="accommodation">
+    <h2>Where to Stay</h2>
+
+    <div class="card">
+        <p>There are many hotels in Eldoret ranging from budget to luxury.</p>
+        <ul>
+            <li>Budget guest houses</li>
+            <li>Mid-range hotels</li>
+            <li>Luxury stays</li>
+        </ul>
+    </div>
+</section>
+
+<section id="food">
+    <h2>Local Food</h2>
+
+    <div class="card">
+        <p>Don’t miss trying:</p>
+        <ul>
+            <li>Ugali & Nyama Choma</li>
+            <li>Chapati & Beans</li>
+            <li>Kenyan Tea (Chai)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="tips">
+    <h2>Travel Tips</h2>
+
+    <div class="card">
+        <ul>
+            <li>Carry cash for small expenses.</li>
+            <li>Use trusted transport options.</li>
+            <li>Keep your belongings safe.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="card">
+        <form onsubmit="showMessage(); return false;">
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Message:</label>
+            <textarea required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="msg"></p>
+    </div>
+</section>
+
+<button onclick="topFunction()" id="topBtn">Top</button>
+
+<footer>
+    <p>&copy; 2026 Travel Eldoret Guide</p>
+    <p>Contact: 0112004039</p>
+</footer>
+
+<script>
+    function showMessage() {
+        document.getElementById("msg").innerText = "Message sent successfully!";
+    }
+
+    let btn = document.getElementById("topBtn");
+
+    window.onscroll = function() {
+        if (document.documentElement.scrollTop > 100) {
+            btn.style.display = "block";
+        } else {
+            btn.style.display = "none";
+        }
+    };
+
+    function topFunction() {
+        document.documentElement.scrollTop = 0;
+    }
+</script>
+
+</body>
+</html>
